@@ -143,7 +143,7 @@ The extension currently focuses on **static pointer patterns**, including:
 * pointer reference assignments
 * linked list traversal via `->`
 
-More advanced patterns such as `malloc`, pointer arithmetic, and function pointers may be added in future versions.
+More advanced patterns such as `malloc`, pointer arithmetic, and function pointers WILL be added in future versions.
 
 ---
 
@@ -153,6 +153,6 @@ Suggestions and improvements are welcome. Feel free to open issues or submit pul
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 From Swastik with Love ❤️
 
 Created as a developer tooling project to help visualize pointer behavior in C/C++.
