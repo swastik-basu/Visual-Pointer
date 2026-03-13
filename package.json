@@ -1,0 +1,23 @@
+{
+  "name": "visual-pointer",
+  "displayName": "Visual Pointer",
+  "description": "Visualize pointer relationships in C/C++",
+  "version": "0.0.1",
+  "publisher": "basu",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./extension.js",
+  "contributes": {},
+  "scripts": {},
+  "devDependencies": {
+    "@types/vscode": "^1.75.0",
+    "@types/node": "20.x"
+  }
+}
