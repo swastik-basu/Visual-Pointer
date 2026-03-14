@@ -3,15 +3,25 @@
   "displayName": "Visual Pointer",
   "description": "Visualize pointer relationships in C/C++",
   "version": "0.0.1",
-  "publisher": "basu",
+  "icon": "images/icon.png",
+  "publisher": "SwastikBasu626",
   "engines": {
     "vscode": "^1.75.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/swastik-basu/Visual-Pointer"
+  },
+  "galleryBanner.color": {
+    "color": "#FFB74D",
+    "theme": "dark"
   },
   "categories": [
     "Other"
   ],
   "activationEvents": [
-    "*"
+    "onLanguage:c",
+    "onLanguage:cpp"
   ],
   "main": "./extension.js",
   "contributes": {},
